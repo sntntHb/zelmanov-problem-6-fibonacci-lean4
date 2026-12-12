@@ -28,7 +28,7 @@ In Efim Zelmanov, *Some open problems in the theory of infinite dimensional alge
 - **Petrogradsky–Shestakov–Zelmanov (2010)** (*Groups Geom. Dyn.* **4**, 873–900) proved that for every non-critical prime $p \ne m^2 + m + 1$ (in particular, for $p = 2$), the associative hull $A$ is **graded-nil** (every homogeneous element in the natural $\mathbb{Z}^2$-grading is nilpotent).
 - **Krylyouk (2011)** (*J. Lie Theory*) and **Bartholdi** proved that in critical characteristics $p = m^2 + m + 1$ ($p = 3, 7, 13, \dots$), $A$ is **not** even graded-nil (hence not nil).
 - For **$p = 2$** (Petrogradsky's canonical Fibonacci algebra, the flagship non-critical graded-nil case), whether $A$ is a nil algebra remained open for nearly two decades and was explicitly stated as an **open conjecture** by Victor Petrogradsky in *Fibonacci Lie algebra revisited*, **arXiv:2410.08832** (October 2024), **Section 8.3, Conjecture 6(2)**:
-  > *"Let $p = 2$ and $`A = \operatorname{Alg}(v_1, v_2)`$ be the associative hull of the Fibonacci Lie algebra. Then (2) $A$ is not nil."*
+  > "Let $p = 2$ and $`A = \operatorname{Alg}(v_1, v_2)`$ be the associative hull of the Fibonacci Lie algebra. Then (2) $A$ is not nil."
 
 No resolution appeared in 2025–2026 prior to this work.
 

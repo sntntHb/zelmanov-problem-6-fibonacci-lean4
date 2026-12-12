@@ -2,6 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Init--only%20(zero%20external)-brightgreen)](#verification)
+[![unsolved-science PR #4944](https://img.shields.io/badge/unsolved--science-PR%20%234944-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4944)
 
 A complete, standalone Lean 4 (`v4.36.0`, `Init`-only) unconditional **disproof** of **Problem 6** from Efim Zelmanov, *Some open problems in the theory of infinite dimensional algebras*, *Journal of the Korean Mathematical Society* **44**(5), 2007, pp. 1185–1195 (DOI: `10.4134/JKMS.2007.44.5.1185`) in the canonical characteristic-$2$ Fibonacci case — equivalently, an unconditional **proof** of **Conjecture 6(2)** from Victor Petrogradsky, *Fibonacci Lie algebra revisited*, `arXiv:2410.08832` (October 2024), Section 8.3.
 
