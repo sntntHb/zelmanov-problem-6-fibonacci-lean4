@@ -1,0 +1,23 @@
+{
+  "title": "Disproof of Zelmanov (2007) Problem 6 in Characteristic 2 (Proof of Petrogradsky 2024 Conjecture 6(2))",
+  "description": "A complete, standalone Lean 4 (v4.36.0, Init-only) unconditional disproof of Problem 6 from Efim Zelmanov, Some open problems in the theory of infinite dimensional algebras, Journal of the Korean Mathematical Society 44(5), 2007, pp. 1185–1195 (DOI: 10.4134/JKMS.2007.44.5.1185) in the canonical characteristic-$2$ Fibonacci case — equivalently, an unconditional proof of Conjecture 6(2) from Victor Petrogradsky, Fibonacci Lie algebra revisited, arXiv:2410.08832 (October 2024), Section 8.3.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2410.08832",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
