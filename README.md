@@ -1,5 +1,7 @@
 # Disproof of Zelmanov (2007) Problem 6 in Characteristic 2 (Proof of Petrogradsky 2024 Conjecture 6(2))
 
+[![Verify Lean 4](https://github.com/sntntHb/zelmanov-problem-6-fibonacci-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/zelmanov-problem-6-fibonacci-lean4/actions/workflows/verify.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25264792.svg)](https://doi.org/10.5281/zenodo.25264792)
+
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Init--only%20(zero%20external)-brightgreen)](#verification)
 [![unsolved-science PR #4944](https://img.shields.io/badge/unsolved--science-PR%20%234944-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4944)
