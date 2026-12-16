@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Disproof of Zelmanov (2007) Problem 6 in Characteristic 2 (Proof of Petrogradsky 2024 Conjecture 6(2))"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/zelmanov-problem-6-fibonacci-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-16"
